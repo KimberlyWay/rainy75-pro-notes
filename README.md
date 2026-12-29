@@ -1,3 +1,9 @@
+<p><picture>
+  <source media="(max-width: 600px)" srcset="docs/banner-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+  <img src="docs/banner-light.svg" width="100%" alt="WOBKEY Rainy 75 Pro в BatteryHub: заметки">
+</picture></p>
+
 # WOBKEY Rainy 75 Pro в BatteryHub: заметки
 
 Попытка добавить клавиатуру в [BatteryHub](https://github.com/ferloom/Wireless-Device-Battery-Monitor) (29.12.2026). Работа остановлена, автору не отправлялась. Здесь всё, что удалось выяснить, и код на момент остановки.
